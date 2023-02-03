@@ -9,13 +9,15 @@ Diagram of the controller
 
 ## Gamepad 1
 ### Drive
-Right Stick  -  Drive   
+Right Stick  -  Strafing
+Left Stick - Drive  
 Left and Right Trigger - Turn      
 Left Bumper - Toggle Slow Mode   
 
 ## Gamepad 2
-### Lift 
-Right Bumper - Lift Reset
+### Lift and claw
+Right Bumper - Lift Reset  
+Left Bumper - Claw Toggle
 ### Junctions
 A - Ground   
 X - Low   
